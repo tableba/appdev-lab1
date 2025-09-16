@@ -10,10 +10,15 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
@@ -54,6 +59,8 @@ fun RandomSentenceCardPreview() {
 
 @Composable
 fun RandomSentenceCard (modifier: Modifier = Modifier, stringRes: Int) {
+    var sentenceRes: Int by remember {mutableStateOf(RandomSentence().stringResourceId)}
+
     Box(
         modifier = Modifier.fillMaxSize(),
         contentAlignment = Alignment.Center
@@ -68,11 +75,16 @@ fun RandomSentenceCard (modifier: Modifier = Modifier, stringRes: Int) {
                 modifier = Modifier.fillMaxWidth()
             )
             Text (
-                text = stringResource(stringRes),
+                text = stringResource(sentenceRes),
                 modifier = Modifier.fillMaxWidth(0.9f).padding(top = 30.dp),
                 style = MaterialTheme.typography.headlineSmall,
                 textAlign = TextAlign.Center
             )
+            Button (
+                onClick = { sentenceRes = RandomSentence().stringResourceId}
+            ) {
+                Text ("Click me")
+            }
         }
     }
 
