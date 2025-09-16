@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">lab1</string>
+    <string name="sentence1">Well, at least I’ll learn a lot today!</string>
+    <string name="sentence2">This job might actually be… kind of okay?</string>
+    <string name="sentence3">I can probably handle this, one task at a time!</string>
+    <string name="sentence4">Maybe my coworkers won’t be too terrible today!</string>
+    <string name="sentence5">I’m sure I made the right choice… somehow!</string>
+    <string name="sentence6">Early mornings mean I get a head start… right?</string>
+    <string name="sentence7">Things could turn out worse, so today isn’t so bad!</string>
+    <string name="sentence8">I might even enjoy a moment or two… eventually!</string>
+    <string name="sentence9">At least I’m working hard for my future… I hope!</string>
+    <string name="sentence10">Tomorrow could be a little better, and that’s something!</string>
 </resources>
